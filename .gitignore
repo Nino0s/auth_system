@@ -1,0 +1,13 @@
+# Sensitive database configuration
+db.php
+
+# Dependency directory
+/vendor
+
+# System/IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
